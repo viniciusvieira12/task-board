@@ -1,0 +1,40 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001
+      author: Vinicius
+      changes:
+        - sqlFile:
+            path: db/changelog/migrations/CREATE_TABLE_202508241938.sql
+            relativeToChangelogFile: false
+
+  - changeSet:
+      id: 002
+      author: Vinicius
+      changes:
+        - sqlFile:
+            path: db/changelog/migrations/BOARDS_COLUMNS_202508240954.sql
+            relativeToChangelogFile: false
+
+  - changeSet:
+      id: 003
+      author: Vinicius
+      changes:
+        - sqlFile:
+            path: db/changelog/migrations/CREATE_TABLE_CARDS_202508241004.sql
+            relativeToChangelogFile: false
+
+  - changeSet:
+      id: 004
+      author: Vinicius
+      changes:
+        - sqlFile:
+            path: db/changelog/migrations/CREATE_TABLE_BLOCKS_202508241005.sql
+            relativeToChangelogFile: false
+
+  - changeSet:
+      id: 005
+      author: Vinicius
+      changes:
+        - sqlFile:
+            path: db/changelog/migrations/ALTER_TABLE_BLOCKS_202508241807.sql
+            relativeToChangelogFile: false
